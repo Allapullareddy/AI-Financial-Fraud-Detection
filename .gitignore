@@ -6,3 +6,4 @@ logs/
 data/creditcard.csv
 data/*.part
 .vscode/
+INTERVIEW.md
