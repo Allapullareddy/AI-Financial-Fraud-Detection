@@ -1,0 +1,15 @@
+test_offline (test_reports.Reports.test_offline) ... ok
+test_published_results (test_reports.Reports.test_published_results) ... ok
+test_bands (test_system.System.test_bands) ... ok
+test_dashboard (test_system.System.test_dashboard) ... 2026-12-14 15:52:24.726 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_metrics (test_system.System.test_metrics) ... ok
+test_mysql (test_system.System.test_mysql) ... skipped 'Requires configured MySQL'
+test_saved_batch (test_system.System.test_saved_batch) ... ok
+test_training (test_system.System.test_training) ... ok
+test_validation (test_system.System.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.188s
+
+OK (skipped=1)

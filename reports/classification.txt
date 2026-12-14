@@ -1,0 +1,18 @@
+logistic_regression               precision    recall  f1-score   support
+
+           0    0.99961   0.99975   0.99968     56651
+           1    0.83908   0.76842   0.80220        95
+
+    accuracy                        0.99937     56746
+   macro avg    0.91935   0.88409   0.90094     56746
+weighted avg    0.99934   0.99937   0.99935     56746
+
+random_forest               precision    recall  f1-score   support
+
+           0    0.99965   0.99984   0.99974     56651
+           1    0.89286   0.78947   0.83799        95
+
+    accuracy                        0.99949     56746
+   macro avg    0.94625   0.89466   0.91887     56746
+weighted avg    0.99947   0.99949   0.99947     56746
+
